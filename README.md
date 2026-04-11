@@ -38,7 +38,7 @@ Fuer datengetriebene Entscheidungsunterstuetzung und Monitoring.
 
 - Promotion in Mathematik (Algebraische Geometrie), TU Kaiserslautern 2007
 - Akademische Raete-Stelle an der Universitaet Paderborn (2019--2022)
-- Seit 2024 freiberufliche KI-Automatisierungsberatung
+- Seit Maerz 2026 freiberufliche KI-Automatisierungsberatung
 
 ## Kontakt
 
